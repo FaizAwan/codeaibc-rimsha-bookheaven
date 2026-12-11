@@ -3,7 +3,6 @@ const BOOKS_SEED = [
   { id: 1, title: "The Silent Library", author: "Elena Marsh", authorId: 1, category: "Mystery", price: 18.99, rating: 4.8, reviews: 214, stock: 24, year: 2023, isbn: "978-0-1234-0001", featured: true, bestseller: true, isNew: false, cover: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600&q=80", description: "A rare-book curator discovers a hidden ledger that reveals a century of secrets buried beneath an old English library. Atmospheric, tense and beautifully written." },
   { id: 2, title: "Lantern Over the Sea", author: "Julian Hart", authorId: 2, category: "Fiction", price: 16.50, rating: 4.6, reviews: 158, stock: 40, year: 2024, isbn: "978-0-1234-0002", featured: true, bestseller: true, isNew: true, cover: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&q=80", description: "Two estranged siblings return to a coastal village to restore their grandfather's lighthouse, and find that the light still holds the family's unspoken truths." },
   { id: 3, title: "Atlas of Forgotten Cities", author: "Mira Okafor", authorId: 3, category: "History", price: 29.00, rating: 4.9, reviews: 97, stock: 12, year: 2022, isbn: "978-0-1234-0003", featured: true, bestseller: false, isNew: false, cover: "https://images.unsplash.com/photo-1589998059171-988d887df646?w=600&q=80", description: "A richly illustrated journey through twelve lost cities, from desert trade hubs to river capitals swallowed by time." },
-  { id: 4, title: "Code of the Heart", author: "Rafael Costa", authorId: 4, category: "Romance", price: 14.25, rating: 4.3, reviews: 301, stock: 55, year: 2024, isbn: "978-0-1234-0004", featured: false, bestseller: true, isNew: true, cover: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&q=80", description: "A brilliant software engineer and a stubborn bookshop owner collide over a misplaced manuscript and discover that some algorithms can't predict love." },
   { id: 5, title: "Beyond the Event Horizon", author: "Dr. Ishani Rao", authorId: 5, category: "Science", price: 22.40, rating: 4.7, reviews: 189, stock: 18, year: 2021, isbn: "978-0-1234-0005", featured: true, bestseller: false, isNew: false, cover: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=80", description: "An accessible tour of black holes, spacetime and the quest to see the unseeable, written by a leading astrophysicist." },
   { id: 6, title: "The Garden Keeper", author: "Helena Brooks", authorId: 6, category: "Fiction", price: 15.75, rating: 4.5, reviews: 122, stock: 33, year: 2023, isbn: "978-0-1234-0006", featured: false, bestseller: false, isNew: false, cover: "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600&q=80", description: "A widowed botanist tends a forgotten walled garden and slowly reconnects with a community she had long shut out." },
   { id: 7, title: "Startup Storytelling", author: "Noah Lindqvist", authorId: 7, category: "Business", price: 24.90, rating: 4.4, reviews: 76, stock: 27, year: 2024, isbn: "978-0-1234-0007", featured: false, bestseller: false, isNew: true, cover: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80", description: "Practical frameworks for founders who want their product, pitch and team to tell one compelling story." },
@@ -17,7 +16,6 @@ const BOOKS_SEED = [
 const CATEGORIES = [
   { name: "Fiction", icon: "📖" },
   { name: "Mystery", icon: "🔍" },
-  { name: "Romance", icon: "💌" },
   { name: "Science", icon: "🔭" },
   { name: "History", icon: "🏛️" },
   { name: "Business", icon: "💼" },
@@ -30,7 +28,7 @@ const AUTHORS = [
   { id: 1, name: "Elena Marsh", bio: "Award-winning mystery writer known for slow-burn literary thrillers set in forgotten libraries and archives.", photo: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&q=80" },
   { id: 2, name: "Julian Hart", bio: "Coastal fiction author exploring family, memory and the quiet courage of ordinary lives.", photo: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80" },
   { id: 3, name: "Mira Okafor", bio: "Historian and illustrator who brings lost civilizations back to life with maps and stories.", photo: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=300&q=80" },
-  { id: 4, name: "Rafael Costa", bio: "Romance novelist and software engineer who writes about love in the age of algorithms.", photo: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&q=80" },
+  { id: 4, name: "Rafael Costa", bio: "Software engineer and writer exploring technology, ideas and the stories behind them.", photo: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&q=80" },
   { id: 5, name: "Dr. Ishani Rao", bio: "Astrophysicist making the universe's strangest ideas accessible to curious readers.", photo: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&q=80" }
 ];
 
