@@ -175,6 +175,22 @@ img { max-width: 100%; display: block; }
 .review-card:hover { transform: translateY(-4px); }
 .review-card footer { margin-top: 14px; font-style: normal; color: var(--muted); font-size: .9rem; }
 
+/* Featured novel teaser (homepage) */
+.novel-teaser {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 36px; padding: 40px; align-items: center;
+}
+.novel-teaser-title { font-size: 2.2rem; margin: 6px 0 4px; }
+.novel-teaser-genre { color: var(--primary); font-weight: 600; margin-bottom: 14px; }
+.novel-teaser-text p { margin-bottom: 14px; }
+.novel-teaser-meta { font-size: .85rem; }
+.novel-teaser-chapters {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px;
+}
+.novel-teaser-chapters h4 { font-family: "Playfair Display", serif; font-size: 1.2rem; margin-bottom: 12px; }
+.novel-teaser-chapters ol { padding-left: 20px; }
+.novel-teaser-chapters li { margin: 8px 0; color: var(--muted); }
+.novel-teaser-chapters li:hover { color: var(--primary); }
+
 /* Newsletter */
 .newsletter { padding: 60px 0 80px; }
 .newsletter-box { padding: 48px; text-align: center; }
@@ -301,6 +317,7 @@ th { color: var(--muted); font-weight: 600; }
 @media (max-width: 960px) {
   .layout-split, .detail, .cart-layout, .checkout-layout, .dash-layout, .grid-two { grid-template-columns: 1fr; }
   .side-filter, .summary, .dash-side { position: static; }
+  .novel-teaser { grid-template-columns: 1fr; padding: 28px; }
 }
 @media (max-width: 768px) {
   .nav-toggle { display: block; }
